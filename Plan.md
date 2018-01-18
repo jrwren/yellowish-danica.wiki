@@ -5,6 +5,7 @@ Step 1:
 1. Resolve dependencies, recurse the dependencies
   1. import v. require
   1. like this does https://github.com/MiguelCastillo/pulling-deps
+  1. like this does https://www.npmjs.com/package/resolve
 
 Step 2:
 1. configurable pipeline for operations

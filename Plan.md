@@ -1,6 +1,12 @@
-Now:
-1. Get simple bundling working
+Step 1:
+1. Get simple bundling working.
+  1. browserify - every module gets wrapped in a function.
+  1. rollup - everything goes into a single wrapping function.
 1. Resolve dependencies, recurse the dependencies
+
+Step 2:
+1. configurable pipeline for operations
+2. minify
 
 Later:
 1. Shim node's imports
